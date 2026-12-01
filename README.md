@@ -2,7 +2,7 @@
 # Gaby | Desenvolvedora de Jogos em Formação
 
 <p align="center">
-  <img src="![Banner](https://github.com/user-attachments/assets/fefcc40f-b2e2-4663-88ef-ff90d85dff60)" width="100%" />
+  <img src="![Banner](https://github.com/user-attachments/assets/fefcc40f-b2e2-4663-88ef-ff90d85dff60)" width="500%" />
 </p>
 
 <p align="center">
